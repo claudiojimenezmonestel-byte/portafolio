@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Claudio Jiménez Monestel, estudiante de Ingeniería en Sistemas. Proyectos de datos, desarrollo web y automatización de pruebas.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#101a2b">
+  <title>Claudio Jiménez Monestel | Portafolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="inicio">
+  <a href="#contenido" class="skip-link" data-en="Skip to content">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap nav-shell">
+      <a class="brand" href="#inicio" aria-label="Claudio Jiménez Monestel">
+        <span class="monogram" aria-hidden="true">CJ</span>
+        <span class="brand-name">Claudio Jiménez</span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal" data-en-label="Main navigation">
+        <a href="#proyectos" data-en="Projects">Proyectos</a>
+        <a href="#experiencia" data-en="Experience">Experiencia</a>
+        <a href="#formacion" data-en="Education">Formación</a>
+      </nav>
+      <div class="nav-actions">
+        <div id="language" class="language" role="group" aria-label="Idioma" data-en-label="Language" hidden>
+          <button type="button" data-language="es" aria-pressed="true" aria-label="Español">ES</button>
+          <button type="button" data-language="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <a class="nav-contact" href="#contacto" data-en="Contact">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="nombre">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow" data-en="Systems Engineering · Costa Rica">Ingeniería en Sistemas · Costa Rica</p>
+          <h1 id="nombre">Claudio Jiménez<br>Monestel</h1>
+          <p class="hero-role" data-en="Data analytics, software development and QA">Análisis de datos, desarrollo y QA</p>
+          <p class="hero-intro" data-en="I study Systems Engineering at Universidad Fidélitas. At Farmacia Judana, I helped users with their equipment and prepared sales, inventory and billing reports.">Estudio Ingeniería en Sistemas en la Universidad Fidélitas. En Farmacia Judana di soporte a usuarios y equipos, y preparé reportes de ventas, inventario y facturación.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#proyectos" data-en="View projects">Ver proyectos</a>
+            <a class="button button-ghost" href="https://www.linkedin.com/in/claudio-jim%C3%A9nez-346722361/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+
+        <aside class="spotlight" aria-labelledby="destacado">
+          <p class="eyebrow" data-en="Featured project">Proyecto destacado</p>
+          <h2 id="destacado" data-en="Sales data warehouse">Data warehouse de ventas</h2>
+          <p class="spotlight-number">
+            <strong class="record-count" data-en="19,057">19.057</strong>
+            <span data-en="sales records loaded">registros de ventas cargados</span>
+          </p>
+          <p class="spotlight-flow" data-en="From Excel to SQL Server with Pentaho.">De Excel a SQL Server con Pentaho.</p>
+          <a class="spotlight-link" href="#caso-ventas" data-en="How I loaded the data">Cómo cargué los datos</a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="proyectos" class="wrap section projects" aria-labelledby="proyectos-titulo">
+      <div class="section-heading">
+        <h2 id="proyectos-titulo" data-en="Projects">Proyectos</h2>
+        <p data-en="A selection of projects I worked on at university.">Algunos de los proyectos en los que he trabajado en la universidad.</p>
+      </div>
+
+      <article id="caso-ventas" class="featured-case" aria-labelledby="ventas-titulo">
+        <div class="case-copy">
+          <span class="category" data-en="Data engineering and BI">Ingeniería de datos y BI</span>
+          <h3 id="ventas-titulo" data-en="Sales data warehouse">Data warehouse de ventas</h3>
+          <p data-en="I built the ETL flow in Pentaho to load sales data from Excel into SQL Server. I checked the row count in SQL Server Management Studio after the load.">Armé el flujo ETL en Pentaho para cargar datos de ventas de Excel a SQL Server. Después de la carga, verifiqué el conteo de filas en SQL Server Management Studio.</p>
+          <ul class="chips" aria-label="Herramientas" data-en-label="Tools">
+            <li>Pentaho</li><li>SQL Server</li><li>Power Query</li><li>Power BI</li>
+          </ul>
+        </div>
+        <div class="case-notes">
+          <div class="note">
+            <h4 data-en="Quality checks">Control de calidad</h4>
+            <p data-en="I set aside three records with zero quantities for review.">Separé tres registros con cantidad cero para revisión.</p>
+          </div>
+          <div class="note">
+            <h4 data-en="Reporting">Visualización</h4>
+            <p data-en="I prepared the data in Excel and Power Query and displayed the sales metrics in Power BI.">Preparé los datos con Excel y Power Query y mostré los indicadores de ventas en Power BI.</p>
+          </div>
+        </div>
+      </article>
+
+      <div class="projects-grid">
+        <article class="project-card" aria-labelledby="techshop-titulo">
+          <div class="card-content">
+            <span class="category" data-en="Web development">Desarrollo web</span>
+            <h3 id="techshop-titulo">TechShop</h3>
+            <p data-en="I built an online store with Java and Spring Boot. The catalog uses MySQL and the cart keeps the selected products as users browse.">Hice una tienda en línea con Java y Spring Boot. El catálogo usa MySQL y el carrito conserva los productos conforme el usuario navega por la tienda.</p>
+            <ul class="chips" aria-label="Herramientas" data-en-label="Tools"><li>Java</li><li>Spring Boot</li><li>MySQL</li><li>Thymeleaf</li></ul>
+            <details>
+              <summary data-en="My contribution">Mi aporte</summary>
+              <p data-en="I added create, read, update and delete operations for products, categories and users. I stored cart selections in the HTTP session.">Implementé las operaciones para crear, consultar, editar y eliminar productos, categorías y usuarios. Guardé la selección del carrito en la sesión HTTP.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="project-card" aria-labelledby="qa-titulo">
+          <div class="card-content">
+            <span class="category" data-en="Quality assurance">Aseguramiento de calidad</span>
+            <h3 id="qa-titulo" data-en="Automated web testing">Automatización de pruebas web</h3>
+            <p data-en="I automated browser tests on practice sites such as DemoQA using Selenium and pytest. I reviewed the runs in Allure.">Automaticé pruebas de navegador en sitios de práctica como DemoQA con Selenium y pytest. Revisé los resultados en Allure.</p>
+            <ul class="chips" aria-label="Herramientas" data-en-label="Tools"><li>Python</li><li>Selenium</li><li>pytest</li><li>Allure</li><li>Zephyr</li></ul>
+            <details>
+              <summary data-en="My contribution">Mi aporte</summary>
+              <p data-en="I wrote and ran test cases, and used Zephyr to document test cases for an academic system.">Además de escribir y ejecutar las pruebas, usé Zephyr para documentar casos de un sistema académico.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="project-card" aria-labelledby="eco-titulo">
+          <div class="card-content">
+            <span class="category" data-en="Backend development · In progress">Desarrollo backend · En desarrollo</span>
+            <h3 id="eco-titulo">EcoRetornoCR</h3>
+            <p data-en="I'm building a municipal admin panel for a recycling project. I'm working with PHP and MySQL on the sections for users, machines, materials and rewards.">Estoy desarrollando el panel de administración municipal de un proyecto de reciclaje. Trabajo con PHP y MySQL en las secciones de usuarios, máquinas, materiales y recompensas.</p>
+            <ul class="chips" aria-label="Herramientas" data-en-label="Tools"><li>PHP</li><li>MySQL</li><li>Git</li></ul>
+            <details>
+              <summary data-en="My contribution">Mi aporte</summary>
+              <p data-en="I've added session checks for administrator access and sent the changes to my team in a pull request.">Ya agregué la validación de sesión para administradores y envié esos cambios al equipo en un pull request.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="project-card" aria-labelledby="cm-titulo">
+          <div class="card-content">
+            <span class="category" data-en="Team web project">Proyecto web en equipo</span>
+            <h3 id="cm-titulo">C&amp;M Connect</h3>
+            <p data-en="My team built a web application for an engineering company to showcase its services and projects and receive inquiries through a contact form.">En equipo desarrollamos una aplicación web para que una empresa de ingeniería mostrara sus servicios y proyectos, y recibiera consultas por medio de un formulario.</p>
+            <ul class="chips" aria-label="Herramientas" data-en-label="Tools"><li>Java</li><li>Spring Boot</li><li>Thymeleaf</li><li>MySQL</li><li>Power BI</li><li>Jira</li></ul>
+            <details>
+              <summary data-en="My contribution">Mi aporte</summary>
+              <p data-en="I set up the initial folder structure and worked on the contact form and on sending the inquiries by email.">Organicé la estructura inicial de carpetas y trabajé en el formulario de contacto y en el envío de las consultas por correo.</p>
+              <p data-en="I tracked the team's deliverables and prepared the progress metrics for the Power BI dashboard. I also helped analyze stakeholders and risks and prepare the demo and technical documentation.">Di seguimiento a los entregables del equipo y preparé las métricas de avance para el tablero de Power BI. También participé en el análisis de interesados y riesgos y en la preparación de la demo y la documentación técnica.</p>
+            </details>
+            <a class="project-repository" href="https://github.com/claudiojimenezmonestel-byte/cm-connect" target="_blank" rel="noopener noreferrer" data-en="View code on GitHub">Ver código en GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="background-band">
+      <div class="wrap section profile-grid">
+        <section id="experiencia" class="profile-card" aria-labelledby="experiencia-titulo">
+          <h2 id="experiencia-titulo" data-en="Experience">Experiencia</h2>
+          <p class="profile-meta" data-en="August 2023 – August 2026 · Occasional support since then">Agosto 2023 – agosto 2026 · Soporte ocasional desde entonces</p>
+          <h3 data-en="IT Support Technician">Técnico de soporte</h3>
+          <p class="profile-org">Farmacia Judana</p>
+          <ul class="profile-list">
+            <li data-en="I prepared sales, inventory and billing reports using Power BI and Tableau.">Preparé reportes de ventas, inventario y facturación con Power BI y Tableau.</li>
+            <li data-en="I supported pharmacy users, the pharmacy system and MySQL and MongoDB databases.">Di soporte a usuarios, al sistema de la farmacia y a bases de datos MySQL y MongoDB.</li>
+            <li data-en="I installed software and configured computers and printers used in daily operations.">Instalé software y configuré computadoras e impresoras usadas en la operación diaria.</li>
+          </ul>
+        </section>
+        <section id="formacion" class="profile-card" aria-labelledby="formacion-titulo">
+          <h2 id="formacion-titulo" data-en="Education">Formación</h2>
+          <p class="profile-meta" data-en="Since January 2025 · Expected graduation February 2028">Desde enero de 2025 · Graduación prevista en febrero de 2028</p>
+          <h3 data-en="Systems Engineering">Ingeniería en Sistemas</h3>
+          <p class="profile-org">Universidad Fidélitas</p>
+          <div class="profile-facts">
+            <div><strong data-en="89.91 / 100">89,91 / 100</strong><span data-en="Weighted average">Promedio ponderado</span></div>
+            <div><strong>B2</strong><span data-en="English">Inglés</span></div>
+          </div>
+          <ul class="credential-list" aria-label="Certificaciones" data-en-label="Certifications">
+            <li>IBM SkillsBuild Data Fundamentals</li>
+            <li>Scrum Fundamentals Certified</li>
+            <li>Cisco Networking Academy · CCNA: Introduction to Networks</li>
+            <li>Cisco Networking Academy · CCNA: Switching, Routing, and Wireless Essentials</li>
+            <li data-en="English Academy, Universidad Fidélitas · Level 8 (2026)">Academia de Inglés, Universidad Fidélitas · Nivel 8 (2026)</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <section class="wrap section tools-section" aria-labelledby="herramientas">
+      <h2 id="herramientas" data-en="Tools and technologies">Herramientas y tecnologías</h2>
+      <div class="tools-grid">
+        <div>
+          <h3 data-en="Data and automation">Datos y automatización</h3>
+          <p>Power BI · Tableau · Excel · SQL Server · Power Query · Pentaho · Power Automate</p>
+        </div>
+        <div>
+          <h3 data-en="Development">Desarrollo</h3>
+          <p>Java · Spring Boot · Python · PHP · MySQL · MongoDB · Git</p>
+        </div>
+        <div>
+          <h3 data-en="Testing and support">Pruebas y soporte</h3>
+          <p>Selenium · pytest · Allure · Jira · Zephyr · Windows · Microsoft 365</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="contacto" aria-labelledby="contacto-titulo">
+    <div class="wrap contact-layout">
+      <div>
+        <h2 id="contacto-titulo" data-en="Contact">Contacto</h2>
+        <address class="contact-methods">
+          <a href="tel:+50685120501">+506 8512-0501</a>
+          <a href="mailto:claudiojimenezmonestel@gmail.com">claudiojimenezmonestel@gmail.com</a>
+        </address>
+      </div>
+      <a class="button button-primary" href="https://www.linkedin.com/in/claudio-jim%C3%A9nez-346722361/" target="_blank" rel="noopener noreferrer" data-en="Connect on LinkedIn">Conectar en LinkedIn</a>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>Claudio Jiménez Monestel</span>
+      <a href="#inicio" data-en="Back to top">Volver al inicio</a>
+    </div>
+  </footer>
+</body>
+</html>
